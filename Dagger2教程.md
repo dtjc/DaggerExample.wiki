@@ -6,7 +6,7 @@ annotationProcessor "com.google.dagger:dagger-compiler:$rootProject.daggerVersio
 compile "com.google.dagger:dagger :$rootProject.daggerVersion"<br>
 compile "com.google.dagger:dagger-android:$rootProject.daggerVersion"<br>
 annotationProcessor "com.google.dagger:dagger-android-processor:$rootProject.daggerVersion"<br>
-其中daggerVersion为2.3<br>
+其中daggerVersion为2.13<br>
 (注：每一个commit相当于本教程的一个步骤)
 
 ### @Inject
